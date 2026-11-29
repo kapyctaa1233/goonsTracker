@@ -30,7 +30,7 @@ func ParserTarkovGoon() ([]SpotInfo, error) {
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode != http.StatusOK {
-		return nil, fmt.Errorf("error 2: %w", resp.StatusCode)
+		return nil, fmt.Errorf("error 2: %d", resp.StatusCode)
 	}
 	doc, err := goquery.NewDocumentFromReader(resp.Body)
 	if err != nil {

@@ -99,5 +99,5 @@ func between() ([]SpotInfo, error) {
 	if repTime != apiTime {
 		return nil, fmt.Errorf("dif time: %s vs %s", repTime, apiTime)
 	}
-
+	return nil, nil
 }
